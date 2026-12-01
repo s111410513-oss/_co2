@@ -1,0 +1,8 @@
+// by Nisan and Schocken, MIT Press.
+/** Computes the value of 1 + (2 * 3) and prints the result. */
+class Main {
+   function void main() {
+      do Output.printInt(1 + (2 * 3));
+      return;
+   }
+}
