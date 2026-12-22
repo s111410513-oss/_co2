@@ -128,25 +128,6 @@
 
 我認為這門課最大的收穫，是學會用分層的方式理解計算機系統，並透過實際撰寫、測試與除錯，把課堂上的理論轉化成具體成果。未來我會繼續累積程式設計與系統開發能力，將這些基礎應用在更多實際專案中。
 
-## 七、相關作業紀錄
-
-以下連結為本學期 GitHub 作業內容：
-
-| 單元 | 作業內容 | GitHub |
-|---|---|---|
-| 01 | 基本邏輯閘 | [Project 1](../tree/main/01) |
-| 02 | 算術邏輯單元 ALU | [Project 2](../tree/main/02) |
-| 03 | 記憶體元件 | [Project 3](../tree/main/03) |
-| 04 | 機器語言程式 | [Project 4](../tree/main/04) |
-| 05 | CPU 與 Computer | [Project 5](../tree/main/05) |
-| 06 | 組譯器相關練習 | [Project 6](../tree/main/06) |
-| 07 | VM 堆疊運算 | [Project 7](../tree/main/07) |
-| 08 | VM 程式流程與函式呼叫 | [Project 8](../tree/main/08) |
-| 09 | Jack 程式語言 | [Project 9](../tree/main/09) |
-| 10 | Jack 語法分析 | [Project 10](../tree/main/10) |
-| 11 | Jack 編譯器 | [Project 11](../tree/main/HW12) |
-| 12 | Jack OS 相關檔案 | [Project 12](../tree/main/12) |
-
 ---
 
 **課程：** 計算機結構（Nand2Tetris）  
